@@ -1,0 +1,32 @@
+type User {
+  id: ID!
+  title: String!
+  text: String!
+  isPublished: Boolean!
+}
+
+type ReturnUser {
+  id: ID!
+  name: String!
+  email: String!
+}
+
+input LoginUser {
+  email: String!
+  password: String!
+}
+
+input SignUpUser {
+  name: String!
+  email: String!
+  password: String!
+}
+
+type Mutation {
+  login(input: LoginUser!): ReturnUser!
+  signUp(input: SignUpUser!): ReturnUser!
+}
+
+# type Subscription {
+#   postCreated: Post
+# }
